@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>cards</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 1600px; height: 900px; background: #0b2e2a; color: #f4f6fb; font-family: "Segoe UI", system-ui, sans-serif;
+         display: flex; flex-direction: column; justify-content: center; padding: 0 120px; }
+  section { display: none; }
+  section.on { display: block; }
+  .kick { color: #25d366; font-size: 26px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+  h1 { font-size: 84px; line-height: 1.05; margin: 18px 0 26px; font-weight: 800; }
+  p { font-size: 34px; color: #c9ddd9; line-height: 1.4; max-width: 1250px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 34px; }
+  .card { background: #134540; border-radius: 22px; padding: 30px 34px; }
+  .card b { display: block; font-size: 32px; margin-bottom: 10px; color: #fff; }
+  .card span { font-size: 25px; color: #c9ddd9; line-height: 1.35; }
+  .url { display: inline-block; margin-top: 34px; background: #25d366; color: #0b2e2a; font-weight: 800; font-size: 36px;
+         padding: 18px 34px; border-radius: 16px; }
+</style></head><body>
+<section id="intro">
+  <div class="kick">Recepcionista con IA para WhatsApp</div>
+  <h1>Los pacientes escriben.<br>La cita queda en la agenda.</h1>
+  <p>Para clínicas: responde dudas, reserva y cancela citas, y pasa las urgencias a una persona. A cualquier hora.</p>
+</section>
+<section id="results">
+  <div class="kick">Hecho para producción</div>
+  <div class="grid">
+    <div class="card"><b>Sin dobles reservas</b><span>Cada media hora ocupada es una clave primaria. La base de datos lo impide, no el código.</span></div>
+    <div class="card"><b>Cada paciente, solo sus citas</b><span>El teléfono sale de la sesión de WhatsApp, nunca del modelo.</span></div>
+    <div class="card"><b>Webhook seguro</b><span>Firma de Meta verificada con HMAC. Cada mensaje se procesa una sola vez.</span></div>
+    <div class="card"><b>8 tests</b><span>Agenda, cancelaciones, agente y webhook. Pasan sin llamar a la API.</span></div>
+  </div>
+</section>
+<section id="end">
+  <div class="kick">Código abierto</div>
+  <h1>Míralo por dentro</h1>
+  <p>Python · FastAPI · Claude con tool use · SQLite · WhatsApp Cloud API</p>
+  <div class="url">github.com/juangpazx/whatsapp-ai-receptionist</div>
+</section>
+<script>document.getElementById(location.hash.slice(1) || 'intro').classList.add('on')</script>
+</body></html>
