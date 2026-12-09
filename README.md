@@ -10,6 +10,12 @@ Agente que atiende a los pacientes de una clínica dental por WhatsApp, las 24 h
 
 Hecho con Claude, tool use, FastAPI, SQLite y la WhatsApp Cloud API de Meta.
 
+![Demo](img/demo.gif)
+
+Conversación real con el agente en el simulador. A la derecha, lo que ve recepción: la cita reservada y la urgencia pasada a una persona.
+
+![Conversación completa](img/conversation.png)
+
 ## Cómo funciona
 
 ```

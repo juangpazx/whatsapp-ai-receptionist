@@ -112,6 +112,7 @@ async function send(text) {
   } catch (e) {
     typing.className = "msg in"; typing.textContent = "⚠️ No hay conexión con el servidor";
   }
+  $("msgs").scrollTop = $("msgs").scrollHeight;
   refresh();
 }
 
